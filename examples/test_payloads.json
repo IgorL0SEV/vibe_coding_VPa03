@@ -1,0 +1,9 @@
+{
+  "description": "Проверяемые адреса и ожидаемый результат для main.py",
+  "checks": [
+    {
+      "url": "https://google.com",
+      "expected_status": 200
+    }
+  ]
+}
